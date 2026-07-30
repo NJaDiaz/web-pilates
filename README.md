@@ -4,7 +4,7 @@ Aplicación web integral diseñada para la gestión de un centro de pilates, que
 El sistema resuelve la logística de cupos en tiempo real, permitiendo que las alumnas autogestionen sus horarios y la instructora centralice el control de su estudio en una sola plataforma.
 
 # 🔗 Demo
-https://tu-proyecto.vercel.app/
+https://web-pilates.vercel.app/
 
 ⚠️ Nota: El sistema de reservas y el panel administrativo requieren autenticación. La demo pública permite visualizar la landing page y el flujo de login.
 
