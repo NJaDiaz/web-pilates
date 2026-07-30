@@ -397,11 +397,11 @@ export default function Home() {
         <p className="text-center text-xs text-sage-400 mt-8">
           Desarrollado por{" "}
         <a
-          href="https://tuportfolio.com"
-          target="_blank"
+          href="https://velocitstudio.com"
+         target="_blank"
           className="hover:text-sage-600 underline"
         >
-          Veloce Studio
+          Velocit Studio
         </a>
         </p>
       </footer>
